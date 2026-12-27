@@ -7,8 +7,8 @@ Per fer-ne un de nou: copia el format, agafa el número següent i afegeix-lo aq
 | # | Decisió | Estat | Data |
 |---|---|---|---|
 | [0001](docs/adr/0001-project-knowledge-files.md) | El coneixement viu en fitxers propis; la feina, a GitHub Issues | Accepted | 2026-12-27 |
-| [0002](docs/adr/0002-casa-i-castell.md) | Dos edificis a la portada: la casa i el castell | Proposed | 2026-12-27 |
-| [0003](docs/adr/0003-veu-a-la-fase-2.md) | La veu es deixa preparada per a una fase 2 | Proposed | 2026-12-27 |
+| [0002](docs/adr/0002-casa-i-castell.md) | Dos edificis a la portada: la casa i el castell | Accepted | 2026-12-27 |
+| [0003](docs/adr/0003-veu-a-la-fase-2.md) | La veu es deixa preparada per a una fase 2 | Accepted | 2026-12-27 |
 | [0004](docs/adr/0004-publicacio-a-github-pages.md) | La web es publica a contes.soms.cat amb GitHub Pages | Accepted | 2026-12-27 |
 
 ## Format

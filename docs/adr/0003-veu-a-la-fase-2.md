@@ -1,7 +1,7 @@
 # 0003. La veu es deixa preparada per a una fase 2
 
 - **Date:** 2026-12-27
-- **Status:** Proposed
+- **Status:** Accepted
 
 ## Context
 

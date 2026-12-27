@@ -1,7 +1,7 @@
 # 0002. Dos edificis a la portada: la casa i el castell
 
 - **Date:** 2026-12-27
-- **Status:** Proposed
+- **Status:** Accepted
 
 ## Context
 
