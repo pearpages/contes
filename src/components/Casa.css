@@ -1,6 +1,6 @@
 .casa {
   min-height: 100vh;
-  padding: clamp(1.5rem, 5vw, 4rem) clamp(0.75rem, 4vw, 3rem) 0;
+  padding: clamp(1.5rem, 5vw, 4rem) clamp(0.75rem, 4vw, 3rem) 8rem;
   background: var(--nit);
 }
 
@@ -78,6 +78,76 @@
   text-wrap: balance;
 }
 
+/* El castell té la mateixa planta que la casa: només canvien el dalt i els colors. */
+.casa--castell {
+  padding-top: 1.25rem;
+  background: var(--castell-nit);
+}
+
+.casa__torres {
+  width: 100%;
+  max-width: 64rem;
+  margin: 0 auto -1px;
+}
+
+.casa--castell .casa__facana {
+  padding-top: 0.5rem;
+  background: var(--castell);
+}
+
+.casa--castell .casa__titol {
+  max-width: none;
+  margin-bottom: 0.5rem;
+  color: var(--tinta);
+  text-align: center;
+}
+
+.casa--castell .finestra__vidre {
+  box-shadow: 0 0 0 0.3rem var(--castell-teulada), 0 0 1rem 0.6rem var(--llum);
+}
+
+/* Sempre a la vista i a prop del dit, també a mitja pàgina. */
+.tria {
+  position: fixed;
+  z-index: 1;
+  bottom: max(0.75rem, env(safe-area-inset-bottom));
+  left: 50%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.4rem;
+  width: min(23rem, calc(100% - 1.5rem));
+  padding: 0.4rem;
+  border-radius: 1.75rem;
+  background: var(--paper);
+  box-shadow: 0 0.25rem 1.25rem rgb(20 25 55 / 45%);
+  transform: translateX(-50%);
+}
+
+.tria__opcio {
+  display: grid;
+  justify-items: center;
+  gap: 0.15rem;
+  padding: 0.5rem 0.5rem 0.4rem;
+  border: 0.2rem solid transparent;
+  border-radius: 1.4rem;
+  text-decoration: none;
+  touch-action: manipulation;
+}
+
+.tria__opcio .edifici {
+  height: clamp(2.6rem, 8vw, 3.25rem);
+}
+
+.tria__opcio[aria-current] {
+  border-color: var(--tinta);
+  background: var(--llum);
+}
+
+.tria__nom {
+  font: 700 clamp(0.9rem, 4vw, 1rem) / 1.2 var(--titol);
+  white-space: nowrap;
+}
+
 @media (min-width: 40rem) {
   .casa__finestres {
     grid-template-columns: repeat(3, 1fr);
@@ -92,5 +162,17 @@
 @media (min-width: 64rem) {
   .casa__finestres {
     grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .finestra__imatge {
+    animation: finestra-s-encen 0.35s ease-out;
+  }
+}
+
+@keyframes finestra-s-encen {
+  from {
+    opacity: 0;
   }
 }

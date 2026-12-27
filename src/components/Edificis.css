@@ -1,0 +1,32 @@
+.edifici {
+  --edifici-teulada: var(--teulada);
+  --edifici-paret: var(--facana);
+  --edifici-porta: var(--portico);
+  display: block;
+}
+
+.edifici--castell {
+  --edifici-teulada: var(--castell-teulada);
+  --edifici-paret: var(--castell);
+  --edifici-porta: var(--castell-teulada);
+}
+
+.edifici__teulada {
+  fill: var(--edifici-teulada);
+}
+
+.edifici__paret {
+  fill: var(--edifici-paret);
+}
+
+.edifici__porta {
+  fill: var(--edifici-porta);
+}
+
+.edifici__llum {
+  fill: var(--llum);
+}
+
+.edifici__bandera {
+  fill: var(--facana);
+}

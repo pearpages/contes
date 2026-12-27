@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { audio, imatge } from '../contes/fitxers.ts'
+import { adrecaMon, monDe } from '../contes/index.ts'
 import type { Conte } from '../contes/tipus.ts'
 import { usePagines } from '../usePagines.ts'
 import { Icona } from './Icona.tsx'
@@ -29,7 +30,7 @@ export function Mirar({ conte, ambVeu = false }: { conte: Conte; ambVeu?: boolea
           <button className="mirar__boto" onClick={reinicia} aria-label="Torna a començar">
             <Icona nom="repeteix" />
           </button>
-          <a className="mirar__boto" href="#/" aria-label="Tots els contes">
+          <a className="mirar__boto" href={adrecaMon(monDe(conte))} aria-label="Tots els contes">
             <Icona nom="casa" />
           </a>
         </div>

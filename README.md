@@ -37,8 +37,10 @@ En un conte nou, després de generar les imatges, executa `npm run imatges:pare 
 
 ## Contes màgics («Hi havia una vegada»)
 
-Un tema pot tenir un segon conte, sense en Jaume, que surt al costat del primer dins la mateixa finestra.
-Es fa com qualsevol altre conte, amb dues diferències:
+Els contes sense en Jaume viuen al castell; els d'en Jaume, a la casa. A la portada es canvia d'un edifici a l'altre amb els dos botons de baix.
+Es fan com qualsevol altre conte, amb dues diferències:
 
-- A `src/contes/index.ts` s'afegeix a `magics`, no a `contes`.
+- A `src/contes/index.ts` s'afegeixen a `contesMagics`, a la mateixa posició que el tema té a `contes`.
 - A `escenes.ts` hi ha `nomesEstil = true` (no fa servir la família d'en Jaume) i `model`, la pàgina que fixa com són els personatges. Aquesta es dibuixa primer.
+
+Un conte màgic no surt al castell fins que té tots els dibuixos.

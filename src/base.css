@@ -7,6 +7,9 @@
   --paper: #fbfaf4;
   --tinta: #26304d;
   --llum: #ffe9a8;
+  --castell: #cfc6e6;
+  --castell-teulada: #6b4a94;
+  --castell-nit: #352a5c;
   --titol: 'Grandstander Variable', 'Andika', sans-serif;
   color: var(--tinta);
   background: var(--paper);

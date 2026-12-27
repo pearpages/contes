@@ -18,7 +18,7 @@ it('quan hi ha veu, apareix Escoltar i les pàgines passen soles', () => {
 
   window.location.hash = `#/${conte.id}`
   const { unmount } = render(<App />)
-  expect(screen.getAllByRole('link', { name: /Escoltar/ })).toHaveLength(2)
+  expect(screen.getByRole('link', { name: /Escoltar/ })).toBeTruthy()
   unmount()
 
   window.location.hash = `#/${conte.id}/escoltar`

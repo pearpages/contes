@@ -37,13 +37,23 @@ it('una adreça desconeguda porta a la portada', () => {
   expect(screen.getByText('Contes de cada dia')).toBeTruthy()
 })
 
-it('la finestra de dormir ofereix els dos contes, i del màgic es torna a la mateixa finestra', () => {
-  obre('#/anar-a-dormir')
-  const magic = screen.getByRole('link', { name: 'Mirar: La Lluna que no tenia son' })
-  expect(magic.getAttribute('href')).toBe('#/lluna/mirar')
-  expect(screen.getByRole('link', { name: /Mirar: En Jaume/ })).toBeTruthy()
-  cleanup()
+it('es passa de la casa al castell, i del castell a la casa', () => {
+  obre('')
+  const castell = screen.getByRole('link', { name: 'Castell màgic' })
+  expect(screen.getByRole('link', { name: 'Casa d’en Jaume' }).getAttribute('aria-current')).toBe('page')
+  act(() => {
+    window.location.hash = castell.getAttribute('href')!
+    window.dispatchEvent(new HashChangeEvent('hashchange'))
+  })
+  expect(screen.getByText('Hi havia una vegada')).toBeTruthy()
+  expect(screen.getByRole('link', { name: 'El Drac Badall' })).toBeTruthy()
+  expect(screen.queryByRole('link', { name: conte.titol })).toBeNull()
+})
 
-  obre('#/lluna')
-  expect(screen.getByRole('link', { name: /Mirar: En Jaume/ })).toBeTruthy()
+it('d’un conte màgic es torna al castell, i d’un d’en Jaume, a la casa', () => {
+  obre('#/drac')
+  expect(screen.getByRole('link', { name: 'Tots els contes' }).getAttribute('href')).toBe('#/castell')
+  cleanup()
+  obre('#/dents')
+  expect(screen.getByRole('link', { name: 'Tots els contes' }).getAttribute('href')).toBe('#/')
 })
