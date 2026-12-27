@@ -1,0 +1,65 @@
+:root {
+  --nit: #2c4478;
+  --nit-fosca: #203561;
+  --facana: #f3c95f;
+  --teulada: #b8443f;
+  --portico: #4d8a72;
+  --paper: #fbfaf4;
+  --tinta: #26304d;
+  --llum: #ffe9a8;
+  --titol: 'Grandstander Variable', 'Andika', sans-serif;
+  color: var(--tinta);
+  background: var(--paper);
+  font: 400 1.125rem/1.6 'Andika', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+h1,
+h2 {
+  font-family: var(--titol);
+  font-weight: 750;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+/* Esvaeix les vores de l'aquarel·la perquè es fonguin amb la pàgina. */
+.dibuix {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  margin: 0 auto;
+  mask-image:
+    linear-gradient(to right, transparent, #000 5%, #000 95%, transparent),
+    linear-gradient(to bottom, transparent, #000 5%, #000 95%, transparent);
+  mask-composite: intersect;
+}
+
+:focus-visible {
+  outline: 4px solid var(--teulada);
+  outline-offset: 4px;
+}

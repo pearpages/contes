@@ -1,0 +1,11 @@
+/** Què s'ha de dibuixar a cada pàgina. Només ho fa servir el generador d'imatges. */
+export const escenes: string[] = [
+  'Bedroom at night, soft gentle blue shadows, crescent moon in the arched window. Only the boy cub in BLUE AND WHITE STRIPED PYJAMAS, awake in his wooden bed under the patchwork quilt, eyes wide open. Cosy, not scary.',
+  'Bedroom at night, soft blue. No lamp, only blue moonlight. the boy cub in BLUE AND WHITE STRIPED PYJAMAS in his wooden bed peeks over his patchwork quilt, looking at the wall, where there is one large soft rounded blue-grey shadow of a plush rabbit with two long ears. The rabbit itself is not visible. Gentle, funny, not scary.',
+  'Bedroom at night, blue shadowy walls, dark blue window with stars, warm light from the open door. father bear (glasses, green jumper) comes in smiling; the boy cub in BLUE AND WHITE STRIPED PYJAMAS sits in bed reaching out his arms.',
+  'Bedroom at night. father bear (glasses, green jumper) shines a torch at the beige plush rabbit with a blue tummy patch, sitting on a chair; the boy cub in BLUE AND WHITE STRIPED PYJAMAS laughs with relief.',
+  'Bedroom at night. On the blue wall there is one big round spot of warm yellow light, and inside it a large clear dark silhouette of a FLYING BIRD with two spread wings. father bear (glasses, green jumper) sits on the bed holding up both paws crossed toward the light; the boy cub in BLUE AND WHITE STRIPED PYJAMAS sits next to him looking up at the bird shadow, amazed.',
+  'Bedroom at night. On the blue wall there is one big round spot of warm yellow light, and inside it a large clear dark silhouette of a DOG HEAD in profile with an open mouth. the boy cub in BLUE AND WHITE STRIPED PYJAMAS sits on the bed proudly raising one paw toward the light, laughing; father bear (glasses, green jumper) sits behind him with both paws resting on his own knees.',
+  'Bedroom at night. father bear (glasses, green jumper) holds the boy cub in BLUE AND WHITE STRIPED PYJAMAS in his arms, both seen from the side, looking through the big arched window at a deep blue sky with many stars and a crescent moon.',
+  'Bedroom at night, calm soft blue, stars in the arched window. Only the boy cub in BLUE AND WHITE STRIPED PYJAMAS, asleep smiling in his wooden bed under the patchwork quilt, cuddling the beige plush rabbit with a blue tummy patch.',
+]
