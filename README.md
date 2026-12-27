@@ -1,8 +1,13 @@
 # Contes de cada dia
 
-Contes il·lustrats en català per a nens d'uns 3 anys, sobre situacions quotidianes. En Jaume i la Cristina, dos ossets germans, en són els protagonistes.
+[![Publicació](https://github.com/pearpages/contes/actions/workflows/deploy.yml/badge.svg)](https://github.com/pearpages/contes/actions/workflows/deploy.yml)
+[![Llicència: MIT i CC BY-NC-SA 4.0](https://img.shields.io/badge/llic%C3%A8ncia-MIT%20%2B%20CC%20BY--NC--SA%204.0-4d8a72)](#llicència)
+
+Trenta contes il·lustrats en català per a nens d'uns 3 anys. A la casa, en Jaume i la Cristina, dos ossets germans, viuen situacions de cada dia. Al castell, hi ha contes màgics sobre els mateixos temes.
 
 **Obre els contes: [contes.soms.cat](https://contes.soms.cat)**
+
+[![La portada de la web: a l'esquerra, la casa d'en Jaume; a la dreta, el castell màgic. Cada finestra és un conte.](docs/imatges/casa-i-castell.webp)](https://contes.soms.cat)
 
 Cada conte té tres maneres d'entrar-hi:
 
