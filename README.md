@@ -44,3 +44,11 @@ Es fan com qualsevol altre conte, amb dues diferències:
 - A `escenes.ts` hi ha `nomesEstil = true` (no fa servir la família d'en Jaume) i `model`, la pàgina que fixa com són els personatges. Aquesta es dibuixa primer.
 
 Un conte màgic no surt al castell fins que té tots els dibuixos.
+
+## Documentació
+
+Qui vulgui treballar en el projecte, persona o agent, pot començar per [AGENTS.md](AGENTS.md).
+
+## Llicència
+
+El codi és [MIT](LICENSE). Els textos i els dibuixos dels contes són [CC BY-NC-SA 4.0](LICENSE-CONTES.md): es poden compartir i adaptar citant-ne l'origen, sense ús comercial i amb la mateixa llicència.
