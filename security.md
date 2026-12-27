@@ -4,7 +4,7 @@ La superfície d'atac de Contes de cada dia i les regles que la protegeixen. Les
 
 ## Com avisar d'un problema
 
-TODO: activar els avisos privats de GitHub (https://github.com/pearpages/contes/issues/6). Mentrestant, obre una issue que només demani contacte, sense explicar el problema.
+Obre un [avís privat a GitHub](https://github.com/pearpages/contes/security/advisories/new): només el veu qui manté el projecte. No facis servir una issue pública per a un problema sense resoldre.
 
 ## Superfície
 
