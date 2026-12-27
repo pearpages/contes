@@ -1,0 +1,110 @@
+<!doctype html>
+<!-- Targeta de 1200×630 per compartir l'enllaç. Es converteix en public/og.jpg amb «npm run targeta». -->
+<html lang="ca">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Targeta per compartir</title>
+    <link rel="stylesheet" href="../src/base.css" />
+    <link rel="stylesheet" href="../src/components/Edificis.css" />
+    <style>
+      @font-face {
+        font-family: 'Grandstander Variable';
+        src: url('../node_modules/@fontsource-variable/grandstander/files/grandstander-latin-wght-normal.woff2');
+        font-weight: 100 900;
+      }
+      .targeta {
+        position: relative;
+        width: 1200px;
+        height: 630px;
+        overflow: hidden;
+        background: linear-gradient(to right, var(--nit) 50%, var(--castell-nit) 50%);
+      }
+      .targeta__titol {
+        position: absolute;
+        top: 44px;
+        width: 100%;
+        color: #fff;
+        font-size: 104px;
+        text-align: center;
+      }
+      .targeta__edifici {
+        position: absolute;
+        bottom: 0;
+        width: 500px;
+      }
+      .targeta__edifici--casa {
+        left: 50px;
+      }
+      .targeta__edifici--castell {
+        right: 50px;
+      }
+      .targeta__dalt {
+        display: block;
+        width: 100%;
+        margin-bottom: -1px;
+      }
+      .targeta__facana {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+        height: 290px;
+        margin: 0 14px;
+        padding: 28px 34px 0;
+        background: var(--facana);
+      }
+      .targeta__edifici--castell .targeta__facana {
+        margin: 0;
+        padding: 20px 48px 0;
+        background: var(--castell);
+      }
+      .targeta__finestra {
+        width: 100%;
+        height: 210px;
+        border: 8px solid var(--paper);
+        border-radius: 50% 50% 0 0 / 42% 42% 0 0;
+        background: var(--paper);
+        object-fit: cover;
+        box-shadow:
+          0 0 0 6px var(--portico),
+          0 0 18px 12px var(--llum);
+      }
+      .targeta__edifici--castell .targeta__finestra {
+        box-shadow:
+          0 0 0 6px var(--castell-teulada),
+          0 0 18px 12px var(--llum);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="targeta">
+      <h1 class="targeta__titol">Contes de cada dia</h1>
+      <div class="targeta__edifici targeta__edifici--casa">
+        <svg class="targeta__dalt edifici" viewBox="0 0 500 150">
+          <path class="edifici__teulada" d="M250 4 500 110v40H0v-40Z" />
+        </svg>
+        <div class="targeta__facana">
+          <img class="targeta__finestra" src="../src/contes/esmorzar/04.webp" alt="" />
+          <img class="targeta__finestra" src="../src/contes/compartir/07.webp" alt="" />
+        </div>
+      </div>
+      <div class="targeta__edifici targeta__edifici--castell">
+        <svg class="targeta__dalt edifici edifici--castell" viewBox="0 0 680 170">
+          <path class="edifici__bandera" d="M62 4l34 12-34 12ZM618 4l34 12-34 12ZM340 24l30 11-30 11Z" />
+          <path class="edifici__teulada" d="M60 14 112 92H8ZM620 14 672 92H568ZM340 34 384 96H296Z" />
+          <path
+            class="edifici__paret"
+            d="M0 170V112h16V92h88v36h22v-18h28v18h28v-18h28v18h28v-18h28v18h38V96h72v32h38v-18h28v18h28v-18h28v18h28v-18h28v18h22V92h88v20h16v58Z"
+          />
+          <path
+            class="edifici__llum"
+            d="M46 144v-20a14 14 0 0 1 28 0v20ZM606 144v-20a14 14 0 0 1 28 0v20ZM328 138v-14a12 12 0 0 1 24 0v14Z"
+          />
+        </svg>
+        <div class="targeta__facana">
+          <img class="targeta__finestra" src="../src/contes/drac/06.webp" alt="" />
+          <img class="targeta__finestra" src="../src/contes/lluna/01.webp" alt="" />
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

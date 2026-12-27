@@ -15,8 +15,9 @@ Una web estàtica d'una sola pàgina: React i TypeScript amb Vite. No té servid
 | `src/contes/fitxers.ts` | Troba el dibuix i l'àudio de cada pàgina, i tria la versió del pare |
 | `src/components/` | Les pantalles: `Casa` (portada dels dos edificis), `Porta` (tria de format), `Mirar` i `Explicar` |
 | `src/ruta.ts` | Tradueix l'adreça a conte i format |
-| `scripts/` | Creació de dibuixos i veu amb Gemini. No forma part de la web |
-| `illustracions/` | Imatges de referència: l'estil i els personatges |
+| `scripts/` | Creació de dibuixos i veu amb Gemini, i de la targeta per compartir. No forma part de la web |
+| `public/` | Fitxers que es publiquen tal qual: el domini i la targeta per compartir |
+| `illustracions/` | Imatges de referència (l'estil i els personatges) i el disseny de la targeta per compartir |
 
 ## Flux de dades
 
