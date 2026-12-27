@@ -42,7 +42,7 @@ export const volca: Conte = {
         '«Ui… no volia fer-te volar», va dir el volcà, ben trist.',
       ],
       alt: 'El volcà, trist, mira l’ovella dalt de l’arbre.',
-      to: 'Baixa la veu. El volcà està penedit.',
+      to: 'Abaixa la veu. El volcà està penedit.',
       gest: 'Feu «beee».',
       pregunta: 'Com se sent, ara, el volcà?',
     },

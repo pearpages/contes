@@ -29,7 +29,7 @@ export const esmorzar: Conte = {
     {
       text: [
         '«Aquest lleó té gana», diu la mare.',
-        'I posen la taula: el bol, la cullera i el got.',
+        'I paren taula: el bol, la cullera i el got.',
       ],
       alt: 'La mare i l’osset posen un bol, una cullera i un got a la taula.',
       to: 'La mare, amb un somriure a la veu.',

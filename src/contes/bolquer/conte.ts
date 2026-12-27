@@ -47,9 +47,9 @@ export const bolquer: Conte = {
     {
       text: [
         'En Jaume juga i juga… Oh! El pipí s’ha escapat.',
-        '«No passa res», diu el pare. «Roba seca i a jugar!»',
+        '«No passa res», diu el pare. «Roba eixuta i a jugar!»',
       ],
-      alt: 'El pare porta roba seca a l’osset.',
+      alt: 'El pare porta roba eixuta a l’osset.',
       to: 'Sense drama, natural i amable.',
       gest: 'Feu el gest de «no passa res».',
     },

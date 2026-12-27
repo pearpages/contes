@@ -26,7 +26,7 @@ export const anarADormir: Conte = {
     {
       text: ['Primer, desem els cubs. Un, dos i tres!', '«Bona nit, cubs! Fins demà!»'],
       alt: 'L’osset posa els cubs dins d’un cistell.',
-      to: 'Compta a poc a poc, amb alegria. El bona nit, com un secret.',
+      to: 'Compta a poc a poc, amb alegria. El «bona nit», com un secret.',
       gest: 'Compteu amb els dits i digueu adeu amb la mà.',
       pregunta: 'De quin color són els cubs?',
     },

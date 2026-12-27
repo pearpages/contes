@@ -31,7 +31,7 @@ export const robot: Conte = {
         '«Vull saber amagar-me bé», va pensar el robot.',
         'I va anar a veure la mecànica: cric-crac, cric-crac.',
       ],
-      alt: 'El robot entra al taller de la mecànica, una talpeta amb ulleres.',
+      alt: 'El robot entra al taller de la mecànica, un talp amb ulleres.',
       to: 'Decidit, però una mica nerviós.',
       gest: 'Truqueu a la porta: toc, toc.',
       pregunta: 'Qui l’espera, al taller?',

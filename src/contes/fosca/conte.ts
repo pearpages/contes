@@ -56,11 +56,11 @@ export const fosca: Conte = {
     },
     {
       text: [
-        'En Jaume fa un gos. Bub, bub!',
+        'En Jaume fa un gos. Bub-bub!',
         'Quina ombra tan divertida!',
       ],
       alt: 'L’osset fa una ombra de gos a la paret.',
-      to: 'El «bub, bub», divertit.',
+      to: 'El «bub-bub», divertit.',
       gest: 'Feu un gos amb la mà.',
       pregunta: 'Com fa el gos?',
     },

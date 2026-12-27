@@ -3,7 +3,7 @@ import type { Conte } from '../tipus.ts'
 export const enfadat: Conte = {
   id: 'enfadat',
   titol: 'En Jaume està molt enfadat',
-  resum: 'Una torre cau, i un enfado molt gros es va fent petit.',
+  resum: 'Una torre cau, i una ràbia molt grossa es va fent petita.',
   portada: 4,
   pagines: [
     {
@@ -12,7 +12,7 @@ export const enfadat: Conte = {
         'Un cub, dos cubs, tres cubs…',
       ],
       alt: 'L’osset fa una torre de cubs de colors.',
-      to: 'Puja una mica la veu a cada cub.',
+      to: 'Apuja una mica la veu a cada cub.',
       gest: 'Feu una torre amb els punys.',
       pregunta: 'Quants cubs hi ha?',
     },
@@ -58,7 +58,7 @@ export const enfadat: Conte = {
     {
       text: [
         '«…i bufem una espelma.» Fuuuuu!',
-        'L’enfado es fa petit, petit.',
+        'La ràbia es fa petita, petita.',
       ],
       alt: 'L’osset bufa el dit de la mare com si fos una espelma.',
       to: 'Un buf llarg i suau.',

@@ -12,7 +12,7 @@ export const migdiada: Conte = {
         'En Jaume es frega els ulls.',
       ],
       alt: 'L’osset, assegut a la catifa, es frega els ulls.',
-      to: 'Baixa la veu des del començament.',
+      to: 'Abaixa la veu des del començament.',
       gest: 'Fregueu-vos els ulls.',
     },
     {
@@ -79,7 +79,7 @@ export const migdiada: Conte = {
         '«Bona tarda, gat! Ara sí que juguem!»',
       ],
       alt: 'L’osset, ben despert, juga amb un gat.',
-      to: 'Puja la veu a poc a poc, fins a l’alegria.',
+      to: 'Apuja la veu a poc a poc, fins a l’alegria.',
       gest: 'Estireu-vos ben amunt.',
       pregunta: 'A què jugaràs després de dormir?',
     },

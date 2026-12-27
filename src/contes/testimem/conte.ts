@@ -39,9 +39,9 @@ export const testimem: Conte = {
         '«I quan m’enfado i crido?»',
         '«Quan t’enfades, també t’estimem.»',
       ],
-      alt: 'L’osset, enfadat, creua els braços i la mare seu al seu costat.',
+      alt: 'L’osset, enfadat, encreua els braços i la mare seu al seu costat.',
       to: 'Tranquil·la i ferma.',
-      gest: 'Creueu els braços i, després, obriu-los.',
+      gest: 'Encreueu els braços i, després, obriu-los.',
     },
     {
       text: [

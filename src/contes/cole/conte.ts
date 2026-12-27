@@ -2,13 +2,13 @@ import type { Conte } from '../tipus.ts'
 
 export const cole: Conte = {
   id: 'cole',
-  titol: 'En Jaume va al cole',
+  titol: 'En Jaume va a l’escola',
   resum: 'Un petó guardat a la mà ajuda a esperar fins que la mare torna.',
   portada: 3,
   pagines: [
     {
       text: [
-        'Avui en Jaume va al cole.',
+        'Avui en Jaume va a l’escola.',
         'Es posa la motxilla groga a l’esquena.',
       ],
       alt: 'L’osset es posa una motxilla groga.',
@@ -28,10 +28,10 @@ export const cole: Conte = {
     },
     {
       text: [
-        'A la porta del cole, en Jaume agafa fort la mà de la mare.',
+        'A la porta de l’escola, en Jaume agafa fort la mà de la mare.',
         '«Vull que et quedis», diu fluixet.',
       ],
-      alt: 'L’osset, una mica trist, agafa la mà de la mare davant del cole.',
+      alt: 'L’osset, una mica trist, agafa la mà de la mare davant de l’escola.',
       to: 'Més lenta. En Jaume, amb la veu petita.',
       gest: 'Agafa-li la mà ben fort.',
     },
