@@ -1,3 +1,5 @@
+import '@pearpages/credit/credit.css'
+import { Credit } from '@pearpages/credit/react'
 import { imatge, teDibuixos } from '../contes/fitxers.ts'
 import { adrecaMon, mons, type Mon } from '../contes/index.ts'
 import { CasaPetita, CastellPetit, TorresDelCastell } from './Edificis.tsx'
@@ -48,6 +50,9 @@ export function Casa({ mon }: { mon: Mon }) {
             </li>
           ))}
         </ul>
+      </div>
+      <div className="casa__credit" lang="en">
+        <Credit />
       </div>
       <Tria mon={mon} />
     </main>

@@ -78,6 +78,14 @@
   text-wrap: balance;
 }
 
+/* Els dos colors que deixa triar @pearpages/credit, per a un fons fosc. */
+.casa__credit {
+  --sk-ink-soft: #dfe4f2;
+  --sk-accent: var(--facana);
+
+  padding-top: 1.5rem;
+}
+
 /* El castell té la mateixa planta que la casa: només canvien el dalt i els colors. */
 .casa--castell {
   padding-top: 1.25rem;

@@ -25,7 +25,7 @@ El repositori és públic. No s'hi posen fotos ni dades de persones reals, ni a 
 
 ## Dependències
 
-Les mínimes: a la web hi arriben React i dues fonts tipogràfiques, servides des de la mateixa web. El fitxer de versions (`package-lock.json`) es desa al repositori. TODO: set up Dependabot (https://github.com/pearpages/contes/issues/5), perquè les actualitzacions encara no són automàtiques.
+Les mínimes: a la web hi arriben React, dues fonts tipogràfiques i el crèdit compartit `@pearpages/credit`, servits des de la mateixa web. El fitxer de versions (`package-lock.json`) es desa al repositori. TODO: set up Dependabot (https://github.com/pearpages/contes/issues/5), perquè les actualitzacions encara no són automàtiques.
 
 ## Riscos coneguts
 

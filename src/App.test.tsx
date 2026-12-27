@@ -57,3 +57,11 @@ it('d’un conte màgic es torna al castell, i d’un d’en Jaume, a la casa', 
   obre('#/dents')
   expect(screen.getByRole('link', { name: 'Tots els contes' }).getAttribute('href')).toBe('#/')
 })
+
+it('el crèdit surt als dos edificis, però no dins dels contes', () => {
+  for (const [hash, hiEs] of [['', true], ['#/castell', true], [`#/${conte.id}/mirar`, false]] as const) {
+    obre(hash)
+    expect(screen.queryByRole('link', { name: 'pearpages' }) !== null, hash).toBe(hiEs)
+    cleanup()
+  }
+})
