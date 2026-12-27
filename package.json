@@ -3,6 +3,7 @@
   "private": true,
   "license": "(MIT AND CC-BY-NC-SA-4.0)",
   "version": "0.1.0",
+  "homepage": "https://contes.soms.cat",
   "type": "module",
   "scripts": {
     "dev": "vite",

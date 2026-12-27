@@ -29,7 +29,7 @@ Per crear un dibuix, l'script envia a Gemini l'escena i una imatge de referènci
 
 ## Proves, build i publicació
 
-Node surt de `mise.toml`. `npm run build` comprova els tipus i deixa la web a `dist/`, amb camins relatius. Encara no hi ha CI ni cap lloc on es publiqui.
+Node surt de `mise.toml`. `npm run build` comprova els tipus i deixa la web a `dist/`, amb camins relatius. Cada push a `main` engega `.github/workflows/deploy.yml`: passa les proves, construeix la web i la publica a <https://contes.soms.cat> amb GitHub Pages ([ADR-0004](docs/adr/0004-publicacio-a-github-pages.md)). Les branques i les PR encara no es comproven soles.
 
 ### Com es prova (tests)
 

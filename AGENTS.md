@@ -1,6 +1,6 @@
 # Contes de cada dia
 
-Web de contes il·lustrats en català per a nens d'uns 3 anys. Té dos edificis: la casa, amb contes de situacions quotidianes, i el castell, amb contes màgics sobre els mateixos temes. És una web estàtica, sense servidor ni comptes. De moment només funciona en local; encara no està publicada.
+Web de contes il·lustrats en català per a nens d'uns 3 anys. Té dos edificis: la casa, amb contes de situacions quotidianes, i el castell, amb contes màgics sobre els mateixos temes. És una web estàtica, sense servidor ni comptes. Es publica a <https://contes.soms.cat>.
 
 ## Documents del projecte: llegeix-los abans de treballar
 
@@ -25,7 +25,7 @@ Knowledge standard: craft v4 (`/craft:scaffold check` upgrades it)
 4. **Una tria entre alternatives reals** és un ADR nou a `docs/adr/` i una línia a `decisions.md`. Es proposa abans d'acceptar-lo. Un ADR acceptat no s'edita: se'n fa un de nou que el substitueix.
 5. **Tot el que toqui claus, entrada de dades o dependències es compara amb `security.md`**, que s'actualitza si la superfície canvia.
 6. **En acabar una sessió, els resultats van a aquests fitxers i a les issues, no aquí.** Aquest fitxer no és un diari.
-7. Demana confirmació abans de res que surti enfora: push, publicar, desplegar, o gastar saldo de Gemini.
+7. Demana confirmació abans de res que surti enfora: push, publicar, desplegar, o gastar saldo de Gemini. Un push a `main` publica la web.
 
 ## Ordres
 

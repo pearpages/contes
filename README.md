@@ -2,6 +2,8 @@
 
 Contes il·lustrats en català per a nens d'uns 3 anys, sobre situacions quotidianes. En Jaume i la Cristina, dos ossets germans, en són els protagonistes.
 
+**Obre els contes: [contes.soms.cat](https://contes.soms.cat)**
+
 Cada conte té tres maneres d'entrar-hi:
 
 - **Mirar:** només dibuixos, per al nen.

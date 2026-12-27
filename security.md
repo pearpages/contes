@@ -9,6 +9,7 @@ TODO: activar els avisos privats de GitHub (https://github.com/pearpages/contes/
 ## Superfície
 
 - **La web:** estàtica, sense servidor, comptes, formularis, galetes ni analítica. L'única entrada és l'adreça: el text de després de `#` es compara amb la llista de contes i no es mostra ni s'executa.
+- **La publicació:** ho fa GitHub Actions des de `main`, sense cap clau desada. Les accions estan fixades a una versió exacta, i només el pas de publicar té permís per fer-ho.
 - **Els scripts:** els executa a mà qui desenvolupa. El nom del conte només admet lletres minúscules, números i guions, perquè no pugui sortir de la seva carpeta.
 - **Tercers:** només Gemini, i només des dels scripts. Rep les escenes, els textos per a la veu i les imatges de referència.
 
