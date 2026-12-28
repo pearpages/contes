@@ -1,7 +1,14 @@
 .casa {
   min-height: 100vh;
-  padding: clamp(1.5rem, 5vw, 4rem) clamp(0.75rem, 4vw, 3rem) 8rem;
+  padding: 0.5rem clamp(0.75rem, 4vw, 3rem) 8rem;
   background: var(--nit);
+}
+
+.casa__llengua {
+  max-width: 68rem;
+  margin: 0 auto;
+  color: #fff;
+  text-align: right;
 }
 
 .casa__teulada {
@@ -88,7 +95,6 @@
 
 /* El castell té la mateixa planta que la casa: només canvien el dalt i els colors. */
 .casa--castell {
-  padding-top: 1.25rem;
   background: var(--castell-nit);
 }
 

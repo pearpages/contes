@@ -9,6 +9,13 @@
   align-items: center;
 }
 
+.porta__cap {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  justify-content: space-between;
+}
+
 .porta__imatge {
   max-height: 45vh;
 }
@@ -69,7 +76,7 @@
     max-height: 78vh;
   }
 
-  .porta .sortida {
+  .porta__cap {
     grid-column: 1 / -1;
   }
 }

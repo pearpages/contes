@@ -19,3 +19,6 @@ export type Conte = {
   portada: number
   pagines: Pagina[]
 }
+
+/** El que canvia d'un conte en una altra llengua. Els dibuixos i l'ordre són els de l'original. */
+export type Traduccio = Pick<Conte, 'titol' | 'resum' | 'pagines'>

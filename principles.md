@@ -7,8 +7,8 @@ Qualsevol canvi, de codi, textos, dibuixos o procés, compleix aquestes regles. 
 **P1. Cada pàgina és completa: dibuix, text, descripció del dibuix, to i gest.**
 *Why:* el mateix conte es mira sense text, s'explica en veu alta i l'ha de poder seguir qui no veu el dibuix. *Check:* `src/contes/contes.test.ts`.
 
-**P2. El català es revisa amb eines oficials.** Els textos nous passen pel corrector de Softcatalà, i les paraules dubtoses es busquen al DIEC.
-*Why:* la primera versió tenia castellanismes i un accent antic. *Check:* No script: el corrector marca com a error els sorolls inventats, i cal que algú ho decideixi.
+**P2. Els textos es revisen amb eines oficials.** Els textos nous, en català i en castellà, passen pel corrector de Softcatalà. Les paraules dubtoses es busquen al DIEC o, en castellà, al diccionari de la RAE.
+*Why:* la primera versió tenia castellanismes i un accent antic. *Check:* No script: el corrector marca com a error els sorolls inventats, i cal que algú ho decideixi. [ADR-0005](docs/adr/0005-castella-a-es.md)
 
 **P3. Els dibuixos originals no es perden.** Una versió nova es desa a part.
 *Why:* refer un dibuix costa diners i no surt mai igual. *Check:* `src/contes/contes.test.ts` comprova les dues versions del pare.

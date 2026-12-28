@@ -3,7 +3,7 @@
 [![Publicació](https://github.com/pearpages/contes/actions/workflows/deploy.yml/badge.svg)](https://github.com/pearpages/contes/actions/workflows/deploy.yml)
 [![Llicència: MIT i CC BY-NC-SA 4.0](https://img.shields.io/badge/llic%C3%A8ncia-MIT%20%2B%20CC%20BY--NC--SA%204.0-4d8a72)](#llicència)
 
-Trenta-dos contes il·lustrats en català per a nens d'uns 3 anys. A la casa, en Jaume i la Cristina, dos ossets germans, viuen situacions de cada dia. Al castell, hi ha contes màgics sobre els mateixos temes.
+Trenta-dos contes il·lustrats en català per a nens d'uns 3 anys. També hi ha la [versió en castellà](https://contes.soms.cat/es/). A la casa, en Jaume i la Cristina, dos ossets germans, viuen situacions de cada dia. Al castell, hi ha contes màgics sobre els mateixos temes.
 
 **Obre els contes: [contes.soms.cat](https://contes.soms.cat)**
 
@@ -29,6 +29,8 @@ npm run build
 1. Crea la carpeta `src/contes/<nom>/` amb `conte.ts` (text i pistes) i `escenes.ts` (què s'hi dibuixa).
 2. Afegeix-lo a `src/contes/index.ts`, en l'ordre en què ha de sortir a la portada.
 3. Copia `.env.example` a `.env`, posa-hi la clau de Gemini i executa `npm run imatges -- <nom>`.
+
+Per tenir-lo també en castellà, escriu `conte.es.ts` a la mateixa carpeta i afegeix-lo a `src/contes/es.ts`. Sense traducció, el conte no surt a la versió castellana.
 
 Els personatges surten sempre d'`illustracions/personatges.png`. Per refer només unes pàgines: `npm run imatges -- <nom> 3 7`.
 

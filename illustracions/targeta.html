@@ -27,6 +27,11 @@
         font-size: 104px;
         text-align: center;
       }
+      /* «targeta.html#es» ensenya el títol en castellà. */
+      .targeta__titol--es:not(:target),
+      .targeta:has(:target) .targeta__titol--ca {
+        display: none;
+      }
       .targeta__edifici {
         position: absolute;
         bottom: 0;
@@ -77,7 +82,8 @@
   </head>
   <body>
     <div class="targeta">
-      <h1 class="targeta__titol">Contes de cada dia</h1>
+      <h1 class="targeta__titol targeta__titol--ca">Contes de cada dia</h1>
+      <h1 class="targeta__titol targeta__titol--es" id="es" lang="es">Cuentos de cada día</h1>
       <div class="targeta__edifici targeta__edifici--casa">
         <svg class="targeta__dalt edifici" viewBox="0 0 500 150">
           <path class="edifici__teulada" d="M250 4 500 110v40H0v-40Z" />

@@ -79,7 +79,7 @@ export const mons: Record<Mon, Conte[]> = { casa: contes, castell: contesMagics 
 
 export const adrecaMon = (mon: Mon) => (mon === 'castell' ? '#/castell' : '#/')
 
-export const monDe = (conte: Conte): Mon => (contesMagics.includes(conte) ? 'castell' : 'casa')
+export const monDe = (conte: Conte): Mon => (contesMagics.some((c) => c.id === conte.id) ? 'castell' : 'casa')
 
 export const totsElsContes = [...contes, ...contesMagics]
 
