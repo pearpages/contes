@@ -18,9 +18,9 @@ Una web estàtica amb dues entrades, una per llengua: el català a l'arrel i el 
 | `src/llengua.ts`, `src/textos.ts` | En quina llengua es veu la pàgina, i els textos de botons i pantalles en cada llengua |
 | `src/engega.tsx` | Engega la web en una llengua. El criden les dues entrades, `main.tsx` i `main.es.tsx` |
 | `src/ruta.ts` | Tradueix l'adreça a conte i format |
-| `scripts/` | Creació de dibuixos i veu amb Gemini, i de la targeta per compartir. No forma part de la web |
-| `public/` | Fitxers que es publiquen tal qual: el domini i la targeta per compartir |
-| `illustracions/` | Imatges de referència (l'estil i els personatges) i el disseny de la targeta per compartir |
+| `scripts/` | Creació de dibuixos i veu amb Gemini, de la targeta per compartir i de la icona. No forma part de la web |
+| `public/` | Fitxers que es publiquen tal qual: el domini, la targeta per compartir, i la icona i el manifest de cada llengua per posar la web a la pantalla d'inici. Sense connexió no funciona |
+| `illustracions/` | Imatges de referència (l'estil i els personatges) i el disseny de la targeta per compartir i de la icona |
 
 ## Flux de dades
 

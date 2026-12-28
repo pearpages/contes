@@ -34,6 +34,7 @@ Knowledge standard: craft v4 (`/craft:scaffold check` upgrades it)
 - `npm run build`: comprova els tipus i construeix la web a `dist/`.
 - `npm run imatges -- <conte> [pàgines]`: dibuixa pàgines amb Gemini. Gasta saldo i sobreescriu les que ja hi són.
 - `npm run imatges:pare -- <conte> [pàgines]`: fa la versió del pare amb sobrecamisa, desada a part.
+- `npm run icona`: refà les icones de la pantalla d'inici, a partir d'`illustracions/icona.svg`.
 - `npm run targeta`: refà la imatge que surt en compartir l'enllaç, a partir d'`illustracions/targeta.html`. Necessita Google Chrome.
 - `npm run veu -- <conte> [pàgines]`: fase 2, crea la veu. Gasta saldo i necessita macOS.
 

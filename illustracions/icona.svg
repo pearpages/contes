@@ -1,0 +1,12 @@
+<!-- Icona de la web a la pantalla d'inici. Es converteix en PNG amb «npm run icona». -->
+<!-- El dibuix no surt del cercle central: Android retalla les vores. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#2c4478" />
+  <path fill="#ffe9a8" d="M372 92a48 48 0 1 0 40 74a42 42 0 0 1-40-74Z" />
+  <g transform="translate(76 124) scale(4.5)">
+    <path fill="#b8443f" d="M40 4 74 31v5H6v-5Z" />
+    <path fill="#f3c95f" d="M13 36h54v26H13Z" />
+    <path fill="#ffe9a8" d="M21 55V47a6 6 0 0 1 12 0v8Z" />
+    <path fill="#4d8a72" d="M43 62V48a7 7 0 0 1 14 0v14Z" />
+  </g>
+</svg>
