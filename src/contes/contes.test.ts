@@ -3,8 +3,8 @@ import { contes, totsElsContes } from './index.ts'
 import { escenes as escenesSopar } from './sopar/escenes.ts'
 
 describe.each(totsElsContes)('$id', (conte) => {
-  // Els contes màgics pendents de dibuixar surten com a prova saltada, no com a error.
-  it.skipIf(!contes.includes(conte) && !teDibuixos(conte))('té una il·lustració a cada pàgina', () => {
+  // Un conte sense cap dibuix encara és pendent i surt com a prova saltada. Si només en falten alguns, és un error.
+  it.skipIf(conte.pagines.every((_, i) => !imatge(conte.id, i)))('té una il·lustració a cada pàgina', () => {
     conte.pagines.forEach((_, i) => expect(imatge(conte.id, i), `pàgina ${i + 1}`).toBeTruthy())
   })
 

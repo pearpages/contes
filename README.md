@@ -3,7 +3,7 @@
 [![Publicació](https://github.com/pearpages/contes/actions/workflows/deploy.yml/badge.svg)](https://github.com/pearpages/contes/actions/workflows/deploy.yml)
 [![Llicència: MIT i CC BY-NC-SA 4.0](https://img.shields.io/badge/llic%C3%A8ncia-MIT%20%2B%20CC%20BY--NC--SA%204.0-4d8a72)](#llicència)
 
-Trenta contes il·lustrats en català per a nens d'uns 3 anys. A la casa, en Jaume i la Cristina, dos ossets germans, viuen situacions de cada dia. Al castell, hi ha contes màgics sobre els mateixos temes.
+Trenta-dos contes il·lustrats en català per a nens d'uns 3 anys. A la casa, en Jaume i la Cristina, dos ossets germans, viuen situacions de cada dia. Al castell, hi ha contes màgics sobre els mateixos temes.
 
 **Obre els contes: [contes.soms.cat](https://contes.soms.cat)**
 

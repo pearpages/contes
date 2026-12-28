@@ -1,3 +1,4 @@
+import { catifa } from './catifa/conte.ts'
 import { tren } from './tren/conte.ts'
 import { peixet } from './peixet/conte.ts'
 import { sol } from './sol/conte.ts'
@@ -16,6 +17,7 @@ import { osPetit } from './os-petit/conte.ts'
 import { anarADormir } from './anar-a-dormir/conte.ts'
 import { bany } from './bany/conte.ts'
 import { bolquer } from './bolquer/conte.ts'
+import { cinturo } from './cinturo/conte.ts'
 import { cole } from './cole/conte.ts'
 import { compartir } from './compartir/conte.ts'
 import { dents } from './dents/conte.ts'
@@ -34,6 +36,7 @@ import type { Conte } from './tipus.ts'
 export const contes: Conte[] = [
   esmorzar,
   cole,
+  cinturo,
   migdiada,
   compartir,
   enfadat,
@@ -53,6 +56,7 @@ export const contes: Conte[] = [
 export const contesMagics: Conte[] = [
   tren,
   peixet,
+  catifa,
   sol,
   formiga,
   volca,
