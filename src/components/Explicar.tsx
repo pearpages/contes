@@ -1,6 +1,7 @@
 import { imatge } from '../contes/fitxers.ts'
 import type { Conte } from '../contes/tipus.ts'
 import { usePagines } from '../usePagines.ts'
+import { SurtDelConte, TotsElsContes } from './Sortida.tsx'
 import './Explicar.css'
 
 /** Per als pares: el text gran per llegir en veu alta i, a sota, com explicar-lo. */
@@ -12,7 +13,7 @@ export function Explicar({ conte }: { conte: Conte }) {
   return (
     <main className="explicar">
       <header className="explicar__cap">
-        <a href={`#/${conte.id}`}>Tanca</a>
+        <SurtDelConte conte={conte} />
         <span>{acabat ? 'Fi' : `Pàgina ${pagina + 1} de ${total}`}</span>
       </header>
       {actual ? (
@@ -41,7 +42,10 @@ export function Explicar({ conte }: { conte: Conte }) {
       ) : (
         <>
           <img className="dibuix explicar__dibuix" src={imatge(conte.id, total - 1)} alt="" />
-          <h1 className="explicar__lectura explicar__fi">Vet aquí un gat, vet aquí un gos, aquest conte ja s’ha fos.</h1>
+          <div className="explicar__lectura explicar__final">
+            <h1 className="explicar__fi">Vet aquí un gat, vet aquí un gos, aquest conte ja s’ha fos.</h1>
+            <TotsElsContes conte={conte} />
+          </div>
         </>
       )}
       <nav className="explicar__peu" aria-label="Pàgines">

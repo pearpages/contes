@@ -1,9 +1,9 @@
 import { useEffect, useRef, useState } from 'react'
 import { audio, imatge } from '../contes/fitxers.ts'
-import { adrecaMon, monDe } from '../contes/index.ts'
 import type { Conte } from '../contes/tipus.ts'
 import { usePagines } from '../usePagines.ts'
 import { Icona } from './Icona.tsx'
+import { SurtDelConte, TotsElsContes } from './Sortida.tsx'
 import './Mirar.css'
 
 const LLISCAR_MINIM = 50
@@ -30,9 +30,7 @@ export function Mirar({ conte, ambVeu = false }: { conte: Conte; ambVeu?: boolea
           <button className="mirar__boto" onClick={reinicia} aria-label="Torna a començar">
             <Icona nom="repeteix" />
           </button>
-          <a className="mirar__boto" href={adrecaMon(monDe(conte))} aria-label="Tots els contes">
-            <Icona nom="casa" />
-          </a>
+          <TotsElsContes conte={conte} />
         </div>
       </main>
     )
@@ -53,9 +51,9 @@ export function Mirar({ conte, ambVeu = false }: { conte: Conte; ambVeu?: boolea
     >
       <img key={pagina} className="dibuix mirar__dibuix" src={imatge(conte.id, pagina)} alt={conte.pagines[pagina]?.alt} />
       {proxima && <link rel="preload" as="image" href={proxima} />}
-      <a className="mirar__sortir" href={`#/${conte.id}`} aria-label="Surt del conte">
-        <Icona nom="casa" />
-      </a>
+      <div className="mirar__sortir">
+        <SurtDelConte conte={conte} />
+      </div>
       <button className="mirar__zona mirar__zona--anterior" onClick={anterior} disabled={pagina === 0} aria-label="Pàgina anterior">
         <Icona nom="anterior" />
       </button>

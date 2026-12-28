@@ -13,7 +13,7 @@ Una web estàtica d'una sola pàgina: React i TypeScript amb Vite. No té servid
 | `src/contes/` | El contingut. Una carpeta per conte amb el text (`conte.ts`), què s'hi dibuixa (`escenes.ts`) i els dibuixos |
 | `src/contes/index.ts` | Quins contes hi ha, en quin ordre i a quin edifici viuen |
 | `src/contes/fitxers.ts` | Troba el dibuix i l'àudio de cada pàgina, i tria la versió del pare |
-| `src/components/` | Les pantalles: `Casa` (portada dels dos edificis), `Porta` (tria de format), `Mirar` i `Explicar` |
+| `src/components/` | Les pantalles: `Casa` (portada dels dos edificis), `Porta` (tria de format), `Mirar` i `Explicar`. `Sortida` té els dos enllaços per sortir-ne: enrere a la porta, o a l'edifici del conte |
 | `src/ruta.ts` | Tradueix l'adreça a conte i format |
 | `scripts/` | Creació de dibuixos i veu amb Gemini, i de la targeta per compartir. No forma part de la web |
 | `public/` | Fitxers que es publiquen tal qual: el domini i la targeta per compartir |

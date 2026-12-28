@@ -1,0 +1,30 @@
+.sortida {
+  display: inline-flex;
+  gap: 0.75rem;
+  align-items: center;
+  justify-self: start;
+  width: fit-content;
+  font-weight: 700;
+  text-decoration: none;
+  touch-action: manipulation;
+}
+
+.sortida__rodona {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  border: 2px solid var(--nit);
+  border-radius: 50%;
+  background: #fff;
+  font-size: 1.6rem;
+}
+
+.sortida__rodona .edifici {
+  height: 1.5rem;
+}
+
+.sortida:hover .sortida__rodona {
+  background: var(--llum);
+}

@@ -79,14 +79,9 @@
 
 .mirar__sortir {
   position: absolute;
-  top: max(0.75rem, env(safe-area-inset-top));
-  left: 0.75rem;
+  top: max(1rem, env(safe-area-inset-top));
+  left: 1.25rem;
   z-index: 2;
-  display: grid;
-  place-items: center;
-  width: 3rem;
-  height: 3rem;
-  font-size: 1.6rem;
 }
 
 .mirar--final {
@@ -111,7 +106,20 @@
 
 .mirar__sortides {
   display: flex;
-  gap: 2rem;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Al final, el nen tria tot sol: el dibuix ha de ser tan gros com el botó de repetir. */
+.mirar__sortides .sortida__rodona {
+  width: 4.5rem;
+  height: 4.5rem;
+}
+
+.mirar__sortides .edifici {
+  height: 2.4rem;
 }
 
 @media (prefers-reduced-motion: reduce) {

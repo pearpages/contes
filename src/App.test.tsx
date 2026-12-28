@@ -1,6 +1,6 @@
 import { act, cleanup, fireEvent, render, screen } from '@testing-library/react'
 import { App } from './App.tsx'
-import { contes } from './contes/index.ts'
+import { contes, contesMagics } from './contes/index.ts'
 
 const conte = contes[0]!
 const obre = (hash: string) => {
@@ -30,6 +30,15 @@ it('explicar ensenya el text i les pistes, i es pot passar amb el teclat', () =>
   expect(screen.getByText(conte.pagines[0]!.to)).toBeTruthy()
   act(() => void fireEvent.keyDown(window, { key: 'ArrowRight' }))
   expect(screen.getByText(conte.pagines[1]!.text[0]!)).toBeTruthy()
+})
+
+it.each(['mirar', 'explicar'])('de %s se surt a la porta del conte, i al final, a tots els contes', (mode) => {
+  const magic = contesMagics[0]!
+  obre(`#/${magic.id}/${mode}`)
+  expect(screen.getByRole('link', { name: 'Surt del conte' }).getAttribute('href')).toBe(`#/${magic.id}`)
+  expect(screen.queryByRole('link', { name: 'Tots els contes' })).toBeNull()
+  magic.pagines.forEach(() => act(() => void fireEvent.keyDown(window, { key: 'ArrowRight' })))
+  expect(screen.getByRole('link', { name: 'Tots els contes' }).getAttribute('href')).toBe('#/castell')
 })
 
 it('una adreça desconeguda porta a la portada', () => {

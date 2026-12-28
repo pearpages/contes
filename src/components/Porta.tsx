@@ -1,12 +1,13 @@
 import { imatge, teVeu } from '../contes/fitxers.ts'
-import { adrecaMon, monDe } from '../contes/index.ts'
 import type { Conte } from '../contes/tipus.ts'
 import { Icona } from './Icona.tsx'
+import { TotsElsContes } from './Sortida.tsx'
 import './Porta.css'
 
 export function Porta({ conte }: { conte: Conte }) {
   return (
     <main className="porta">
+      <TotsElsContes conte={conte} />
       <img className="dibuix porta__imatge" src={imatge(conte.id, conte.portada)} alt={conte.pagines[conte.portada]?.alt} />
       <div className="porta__text">
         <h1 className="porta__titol">{conte.titol}</h1>
@@ -36,9 +37,6 @@ export function Porta({ conte }: { conte: Conte }) {
             </a>
           )}
         </nav>
-        <a className="porta__casa" href={adrecaMon(monDe(conte))}>
-          Tots els contes
-        </a>
       </div>
     </main>
   )

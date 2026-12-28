@@ -11,11 +11,8 @@
 
 .explicar__cap {
   display: flex;
+  align-items: center;
   justify-content: space-between;
-}
-
-.explicar__cap a {
-  padding: 0.25rem 0.5rem 0.25rem 0;
 }
 
 .explicar__dibuix {
@@ -28,6 +25,12 @@
   max-width: 32ch;
   font-size: clamp(1.45rem, 2.6vw, 2.1rem);
   line-height: 1.4;
+}
+
+.explicar__final {
+  display: grid;
+  gap: 1.5rem;
+  align-content: start;
 }
 
 .explicar__fi {
